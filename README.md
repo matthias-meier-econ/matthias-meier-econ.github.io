@@ -82,7 +82,8 @@ with <a href="http://joachimjungherr.com/" target="_blank">Joachim Jungherr</a>,
 
 </details>
 <a href="https://matthias-meier-econ.github.io/files/JungherrMeierReineltSchott_Maturity_WP.pdf" target="_blank">Working Paper</a> &nbsp; 
-<a href="https://matthias-meier-econ.github.io/files/JungherrMeierReineltSchott_Maturity_Bib.txt" target="_blank">Bibtex </a> &nbsp; 
+<a href="https://matthias-meier-econ.github.io/files/JungherrMeierReineltSchott_Maturity_Bib.txt" target="_blank">Bibtex</a> &nbsp; 
+<a href="https://zenodo.org/records/23606947" target="_blank">Replication Files</a> &nbsp; 
 <!-- 
    <a href="https://matthias-meier-econ.github.io/files/Debt_Maturity_CRC.pdf" target="_blank">CRC Discussion Paper </a> &nbsp; 
 -->
